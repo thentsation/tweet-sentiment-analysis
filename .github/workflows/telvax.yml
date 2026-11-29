@@ -34,6 +34,7 @@ jobs:
             (cd "$RUNNER_TEMP/$p" && tvpm publish --registry "$RUNNER_TEMP/registry")
           done
           echo "TVPM_REGISTRY=$RUNNER_TEMP/registry" >> "$GITHUB_ENV"
+      - run: tvpm install
       - name: Check, format and tests
         run: |
           for f in src/*.tvx; do telvax check "$f"; telvax fmt --check "$f"; done
