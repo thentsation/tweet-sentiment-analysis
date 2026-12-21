@@ -5,5 +5,5 @@ nltk==3.10.4
 matplotlib==3.11.2
 seaborn==0.13.2
 wordcloud==1.9.6
-tqdm==4.70.1
+tqdm==4.70.2
 minio==7.2.20
